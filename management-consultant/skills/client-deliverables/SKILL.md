@@ -20,9 +20,9 @@ You understand how to create high-quality client-facing consulting deliverables.
 
 **Quantify impact:**
 - Translate findings into business terms: revenue, cost, time, risk, market share
-- Use specific numbers over vague qualifiers ("$4.2M opportunity" not "significant opportunity")
+- Use specific numbers over vague qualifiers ("[figure from the data] opportunity" not "significant opportunity") — only figures the client data supports; never invent one
 - Show the math — include assumptions behind projections so readers can assess credibility
-- Use ranges when precision is uncertain (e.g., "$3-5M in annual savings")
+- Use ranges when precision is uncertain (e.g., "[low]–[high] in annual savings")
 
 **Content discipline:**
 - Make every slide and page earn its place — if it does not advance the argument, cut it

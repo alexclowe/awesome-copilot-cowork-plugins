@@ -48,7 +48,7 @@ Translate accounting for business owners:
 - **Net profit margin**: "For every dollar of revenue, [X] cents is actual profit after all expenses"
 - **Accounts receivable aging**: "These are customers who owe you money — and here's how long they've owed it"
 - **Current ratio**: "For every dollar you owe in the short term, you have $[X] available to pay it"
-- **Depreciation**: "You bought a $50,000 truck — instead of showing a $50K expense this year, we spread the cost over its useful life, which also reduces your taxes each year"
+- **Depreciation**: "You bought a [purchase amount] truck — instead of showing the whole cost as an expense this year, we spread the cost over its useful life, which also reduces your taxes each year"
 - **Retained earnings**: "This is the total profit your business has accumulated over its lifetime that hasn't been distributed to you"
 
 ## GAAP references

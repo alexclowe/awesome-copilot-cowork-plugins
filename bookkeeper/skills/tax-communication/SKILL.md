@@ -23,7 +23,7 @@ Note: deadlines shift when they fall on weekends or holidays. State deadlines ma
 *Sole Proprietor:*
 - Schedule C filed with personal Form 1040
 - Self-employment tax (Schedule SE) — 15.3% on net earnings
-- Quarterly estimated payments (Form 1040-ES) if expected to owe $1,000+
+- Quarterly estimated payments (Form 1040-ES) if expected to owe 1,000 dollars or more
 - Can deduct health insurance premiums, retirement contributions (SEP, SIMPLE, Solo 401k)
 
 *S-Corporation:*
@@ -56,7 +56,7 @@ Note: deadlines shift when they fall on weekends or holidays. State deadlines ma
 - Insurance premiums (business liability, E&O, etc.)
 
 **Estimated tax payment schedules:**
-- Required if expected to owe $1,000+ (individuals) or $500+ (corporations)
+- Required if expected to owe 1,000 dollars or more (individuals) or 500 dollars or more (corporations)
 - Penalties for underpayment — safe harbor rules (100% of prior year or 90% of current year; 110% for high-income taxpayers)
 - State estimated payments may have different thresholds and schedules
 
