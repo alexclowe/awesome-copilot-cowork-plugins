@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "418b6588-6625-57ba-b4ba-1a3e53905bb8",
   "packageName": "com.the-ai-career-lab.prompt-engineer",
   "developer": {
@@ -25,10 +25,22 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/eval-rubric"
+    },
+    {
       "folder": "./skills/prompt-optimization-loop"
     },
     {
+      "folder": "./skills/skill-audit"
+    },
+    {
       "folder": "./skills/skill-benchmarking"
+    },
+    {
+      "folder": "./skills/skill-version"
+    },
+    {
+      "folder": "./skills/test-batch"
     }
   ]
 }

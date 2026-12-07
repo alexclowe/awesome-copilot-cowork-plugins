@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "99b39d2b-2742-5ba7-909d-f40e9c730be1",
   "packageName": "com.the-ai-career-lab.optometrist",
   "developer": {
@@ -28,7 +28,19 @@
       "folder": "./skills/clinical-optometry"
     },
     {
+      "folder": "./skills/exam-note"
+    },
+    {
+      "folder": "./skills/insurance-narrative"
+    },
+    {
       "folder": "./skills/patient-communication"
+    },
+    {
+      "folder": "./skills/patient-education"
+    },
+    {
+      "folder": "./skills/referral-letter"
     }
   ]
 }

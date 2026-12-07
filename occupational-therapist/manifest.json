@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "d1d1f074-87dc-512c-9d23-2aaa93ad0613",
   "packageName": "com.the-ai-career-lab.occupational-therapist",
   "developer": {
@@ -25,10 +25,22 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/home-program"
+    },
+    {
       "folder": "./skills/occupational-therapy"
     },
     {
       "folder": "./skills/patient-education"
+    },
+    {
+      "folder": "./skills/progress-report"
+    },
+    {
+      "folder": "./skills/soap-note"
+    },
+    {
+      "folder": "./skills/treatment-plan"
     }
   ]
 }

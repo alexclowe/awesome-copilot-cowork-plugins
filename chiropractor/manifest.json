@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "7da1b7c4-daee-5295-8fd1-c3caff3ec3a2",
   "packageName": "com.the-ai-career-lab.chiropractor",
   "developer": {
@@ -28,7 +28,19 @@
       "folder": "./skills/chiropractic-clinical"
     },
     {
+      "folder": "./skills/medical-necessity"
+    },
+    {
+      "folder": "./skills/pi-narrative"
+    },
+    {
       "folder": "./skills/practice-growth"
+    },
+    {
+      "folder": "./skills/practice-marketing"
+    },
+    {
+      "folder": "./skills/soap-note"
     }
   ]
 }

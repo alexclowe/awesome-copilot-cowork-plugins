@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "c2aa7544-d9ab-55c1-bfc3-d6209af93261",
   "packageName": "com.the-ai-career-lab.esg-sustainability-analyst",
   "developer": {
@@ -25,10 +25,22 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/assess-esg-risk"
+    },
+    {
       "folder": "./skills/carbon-accounting-automation"
     },
     {
+      "folder": "./skills/draft-esg-disclosure"
+    },
+    {
+      "folder": "./skills/extract-esg-data"
+    },
+    {
       "folder": "./skills/regulatory-standard-mapping"
+    },
+    {
+      "folder": "./skills/track-esg-performance"
     }
   ]
 }

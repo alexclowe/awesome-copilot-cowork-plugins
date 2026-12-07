@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "id": "8d0b77bf-4447-52f2-883d-9c8db7f53f95",
   "packageName": "com.the-ai-career-lab.hr-manager",
   "developer": {
@@ -25,10 +25,34 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/audit-hiring-for-bias"
+    },
+    {
+      "folder": "./skills/employee-email"
+    },
+    {
       "folder": "./skills/hr-operations"
     },
     {
+      "folder": "./skills/job-description"
+    },
+    {
+      "folder": "./skills/onboarding-doc"
+    },
+    {
+      "folder": "./skills/policy-draft"
+    },
+    {
+      "folder": "./skills/quiet-firing-detector"
+    },
+    {
       "folder": "./skills/reskilling-pathway-mapper"
+    },
+    {
+      "folder": "./skills/rto-comms"
+    },
+    {
+      "folder": "./skills/severance-negotiation"
     },
     {
       "folder": "./skills/talent-acquisition"

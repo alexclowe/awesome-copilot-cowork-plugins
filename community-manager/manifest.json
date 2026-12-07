@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "e511f217-9595-5f2d-9449-c1e48b0b2039",
   "packageName": "com.the-ai-career-lab.community-manager",
   "developer": {
@@ -25,10 +25,22 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/analyze-sentiment"
+    },
+    {
       "folder": "./skills/community-health-monitoring"
     },
     {
+      "folder": "./skills/moderate-community"
+    },
+    {
       "folder": "./skills/moderation-audit-trail"
+    },
+    {
+      "folder": "./skills/onboard-member"
+    },
+    {
+      "folder": "./skills/run-event-workflow"
     }
   ]
 }

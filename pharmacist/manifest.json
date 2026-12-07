@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "91602d22-5591-5dfe-8e80-5972b585558f",
   "packageName": "com.the-ai-career-lab.pharmacist",
   "developer": {
@@ -28,7 +28,19 @@
       "folder": "./skills/clinical-pharmacy"
     },
     {
+      "folder": "./skills/drug-interaction"
+    },
+    {
+      "folder": "./skills/mtm-note"
+    },
+    {
       "folder": "./skills/patient-communication"
+    },
+    {
+      "folder": "./skills/patient-counsel"
+    },
+    {
+      "folder": "./skills/prior-auth"
     }
   ]
 }

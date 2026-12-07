@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "8c6f592e-5b51-5075-9847-4454927f2682",
   "packageName": "com.the-ai-career-lab.property-manager",
   "developer": {
@@ -28,7 +28,19 @@
       "folder": "./skills/board-communication"
     },
     {
+      "folder": "./skills/board-report"
+    },
+    {
+      "folder": "./skills/budget-narrative"
+    },
+    {
       "folder": "./skills/property-management"
+    },
+    {
+      "folder": "./skills/tenant-notice"
+    },
+    {
+      "folder": "./skills/vendor-email"
     }
   ]
 }

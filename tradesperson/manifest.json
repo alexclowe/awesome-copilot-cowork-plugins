@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "id": "92f2bf10-1011-5665-a70f-8fe4e5fc58a2",
   "packageName": "com.the-ai-career-lab.tradesperson",
   "developer": {
@@ -25,10 +25,22 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/customer-email"
+    },
+    {
       "folder": "./skills/customer-relations"
     },
     {
+      "folder": "./skills/estimate"
+    },
+    {
+      "folder": "./skills/inspection-report"
+    },
+    {
       "folder": "./skills/trade-documentation"
+    },
+    {
+      "folder": "./skills/trade-scope-of-work"
     }
   ]
 }

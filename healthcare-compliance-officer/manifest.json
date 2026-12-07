@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "fa417232-7fc6-5f0e-98a5-dfd07987f986",
   "packageName": "com.the-ai-career-lab.healthcare-compliance-officer",
   "developer": {
@@ -25,10 +25,22 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/assess-data-quality"
+    },
+    {
       "folder": "./skills/clinical-evidence-mapper"
     },
     {
       "folder": "./skills/fda-classification-advisor"
+    },
+    {
+      "folder": "./skills/manage-pccp"
+    },
+    {
+      "folder": "./skills/monitor-adverse-events"
+    },
+    {
+      "folder": "./skills/validate-ai-device"
     }
   ]
 }

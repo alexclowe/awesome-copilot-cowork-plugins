@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "d53c3eff-2d4d-5091-a370-b57d0812541d",
   "packageName": "com.the-ai-career-lab.ai-compliance-officer",
   "developer": {
@@ -25,10 +25,22 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/audit-ai-system"
+    },
+    {
+      "folder": "./skills/eval-autonomous-agent"
+    },
+    {
+      "folder": "./skills/generate-documentation"
+    },
+    {
       "folder": "./skills/high-risk-classification"
     },
     {
       "folder": "./skills/post-market-monitoring"
+    },
+    {
+      "folder": "./skills/track-regulatory-change"
     }
   ]
 }

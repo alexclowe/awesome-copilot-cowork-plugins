@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "0c44e48a-39a9-5425-a14e-cc493a46619b",
   "packageName": "com.the-ai-career-lab.paralegal",
   "developer": {
@@ -25,10 +25,22 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/case-summary"
+    },
+    {
+      "folder": "./skills/client-letter"
+    },
+    {
+      "folder": "./skills/legal-draft"
+    },
+    {
       "folder": "./skills/legal-research"
     },
     {
       "folder": "./skills/legal-writing"
+    },
+    {
+      "folder": "./skills/research-memo"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "448ccff2-c0b8-508d-bffe-30dc298582fd",
   "packageName": "com.the-ai-career-lab.copywriter",
   "developer": {
@@ -25,10 +25,22 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/approval-workflow"
+    },
+    {
+      "folder": "./skills/brief-intake"
+    },
+    {
       "folder": "./skills/client-voice-mapping"
     },
     {
       "folder": "./skills/conversion-psychology"
+    },
+    {
+      "folder": "./skills/draft-batch"
+    },
+    {
+      "folder": "./skills/tone-check"
     }
   ]
 }

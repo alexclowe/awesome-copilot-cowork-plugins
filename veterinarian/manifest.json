@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "d7dea6ff-743b-5726-a01d-368e8c04eadb",
   "packageName": "com.the-ai-career-lab.veterinarian",
   "developer": {
@@ -25,7 +25,19 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/client-email"
+    },
+    {
+      "folder": "./skills/discharge-summary"
+    },
+    {
       "folder": "./skills/pet-owner-communication"
+    },
+    {
+      "folder": "./skills/referral-letter"
+    },
+    {
+      "folder": "./skills/soap-note"
     },
     {
       "folder": "./skills/veterinary-medicine"

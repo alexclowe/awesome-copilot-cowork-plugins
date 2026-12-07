@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "1c951272-0491-5b37-a1e9-05bc6aba642c",
   "packageName": "com.the-ai-career-lab.nurse",
   "developer": {
@@ -25,10 +25,22 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/care-plan"
+    },
+    {
       "folder": "./skills/clinical-nursing"
     },
     {
+      "folder": "./skills/nursing-note"
+    },
+    {
       "folder": "./skills/patient-education"
+    },
+    {
+      "folder": "./skills/patient-education-guidance"
+    },
+    {
+      "folder": "./skills/shift-handoff"
     }
   ]
 }

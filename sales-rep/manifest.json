@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "dd939a84-fecb-52d4-a61b-58ad15dcbe54",
   "packageName": "com.the-ai-career-lab.sales-rep",
   "developer": {
@@ -25,7 +25,19 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/call-prep"
+    },
+    {
+      "folder": "./skills/follow-up"
+    },
+    {
+      "folder": "./skills/prospect-brief"
+    },
+    {
       "folder": "./skills/sales-communication"
+    },
+    {
+      "folder": "./skills/sales-proposal"
     },
     {
       "folder": "./skills/sales-strategy"

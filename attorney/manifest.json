@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "id": "8d2c844f-cb4c-5de5-a7e9-8f2cb9405cf0",
   "packageName": "com.the-ai-career-lab.attorney",
   "developer": {
@@ -28,13 +28,37 @@
       "folder": "./skills/ai-regulatory-mapper"
     },
     {
+      "folder": "./skills/assess-ai-risk-client-systems"
+    },
+    {
+      "folder": "./skills/billing-narrative"
+    },
+    {
+      "folder": "./skills/case-timeline"
+    },
+    {
       "folder": "./skills/client-communication"
+    },
+    {
+      "folder": "./skills/client-memo"
+    },
+    {
+      "folder": "./skills/contract-summary"
+    },
+    {
+      "folder": "./skills/demand-letter"
+    },
+    {
+      "folder": "./skills/deposition-summary"
     },
     {
       "folder": "./skills/legal-practice"
     },
     {
       "folder": "./skills/litigation-workflow"
+    },
+    {
+      "folder": "./skills/motion-draft"
     }
   ]
 }

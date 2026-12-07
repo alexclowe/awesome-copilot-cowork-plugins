@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "id": "c191950f-3fd8-521b-a470-fd360f93a0fd",
   "packageName": "com.the-ai-career-lab.photographer",
   "developer": {
@@ -25,7 +25,19 @@
   "accentColor": "#2B579A",
   "agentSkills": [
     {
+      "folder": "./skills/album-description"
+    },
+    {
+      "folder": "./skills/client-proposal"
+    },
+    {
+      "folder": "./skills/marketing-email"
+    },
+    {
       "folder": "./skills/photography-business"
+    },
+    {
+      "folder": "./skills/shot-list"
     },
     {
       "folder": "./skills/visual-storytelling"

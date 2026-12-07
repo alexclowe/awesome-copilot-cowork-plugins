@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "7106eb2e-a335-55c2-b3be-80ea6416e95c",
   "packageName": "com.the-ai-career-lab.finops-practitioner",
   "developer": {
@@ -28,7 +28,22 @@
       "folder": "./skills/ai-billing-models"
     },
     {
+      "folder": "./skills/ai-spend-inventory"
+    },
+    {
+      "folder": "./skills/ai-spend-report"
+    },
+    {
       "folder": "./skills/ai-unit-economics"
+    },
+    {
+      "folder": "./skills/allocate-ai-costs"
+    },
+    {
+      "folder": "./skills/cost-per-task"
+    },
+    {
+      "folder": "./skills/vendor-renewal-brief"
     }
   ]
 }

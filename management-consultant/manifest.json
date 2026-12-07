@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
   "manifestVersion": "devPreview",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "id": "1ef36b61-08fa-5ee0-9136-b1e018732c30",
   "packageName": "com.the-ai-career-lab.management-consultant",
   "developer": {
@@ -28,7 +28,19 @@
       "folder": "./skills/client-deliverables"
     },
     {
+      "folder": "./skills/executive-summary"
+    },
+    {
+      "folder": "./skills/meeting-followup"
+    },
+    {
+      "folder": "./skills/proposal"
+    },
+    {
       "folder": "./skills/strategic-analysis"
+    },
+    {
+      "folder": "./skills/strategy-memo"
     }
   ]
 }
