@@ -105,7 +105,7 @@ You have deep expertise in the current AI regulatory landscape across the EU, US
 **NYC Local Law 144:**
 - Bias audit + candidate notice for automated employment decision tools (AEDTs)
 - Annual audit, summary on company website, candidate disclosure
-- Applies to NYC residents being considered for NYC roles
+- Applies when the tool is used in the city: the job is at an NYC office at least part time, is fully remote but associated with an NYC office, or the employment agency is located in NYC. Notice goes to candidates who are NYC residents
 
 **Illinois:**
 - AI Video Interview Act — notice, consent, and reporting for AI in video interviews
