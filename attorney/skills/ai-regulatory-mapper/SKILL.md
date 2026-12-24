@@ -61,7 +61,7 @@ You have deep expertise in the current AI regulatory landscape across the EU, US
 - Form ADV disclosures of AI use in advice
 
 **OCC / FRB / FDIC (banking):**
-- SR 11-7 / OCC 2011-12 model risk management — applies to AI/ML models
+- SR 26-2 interagency model risk management guidance (April 2026; replaced SR 11-7) — generative and agentic AI are out of its scope; verify any later agency guidance on them
 - Fair lending laws (ECOA, HMDA, FHA) apply to AI in credit decisions
 - CFPB ECOA adverse action notice requirements for AI-based denials
 
@@ -86,13 +86,14 @@ You have deep expertise in the current AI regulatory landscape across the EU, US
 
 ## US state landscape
 
-**Colorado AI Act (SB 24-205):**
-- Effective Feb 1, 2026
-- Covers "high-risk artificial intelligence systems" making consequential decisions
-- Consequential decisions: education, employment, financial services, government services, healthcare, housing, insurance, legal services
-- Developer obligations: documentation, risk management, transparency
-- Deployer obligations: impact assessment, risk management policy, consumer notice and right to appeal automated decisions
-- Attorney General enforcement; no private right of action
+**Colorado SB 26-189 (replaced the Colorado AI Act, SB 24-205, which never took effect):**
+- Signed May 14, 2026; duties start January 1, 2027
+- Covers automated decision-making technology that materially influences a consequential decision
+- Consequential decisions: education, employment, housing, financial or lending services, insurance, health care, essential government services
+- Developer obligations: technical documentation to deployers, notice of material updates, records kept 3 years
+- Deployer obligations: clear notice of use, plain-language explanation within 30 days of an adverse outcome, a way to request and correct data, meaningful human review on request, records kept 3 years
+- The old law's impact assessment and risk management program requirements were removed
+- Attorney General enforcement; no new private right of action; Attorney General rules due by January 1, 2027. Verify the final rules and the exemptions (for example HIPAA-covered entities)
 
 **California:**
 - SB 942 (AI Transparency Act) — labeling and watermarking obligations for large GenAI providers
@@ -110,8 +111,11 @@ You have deep expertise in the current AI regulatory landscape across the EU, US
 - AI Video Interview Act — notice, consent, and reporting for AI in video interviews
 - Genetic Information Privacy Act (GIPA) — applies to AI processing of genetic data
 
-**Texas (TRAIGA — HB 1709):**
-- Status: monitor enactment / amendments — verify current text
+**Texas (TRAIGA — HB 149, effective January 1, 2026):**
+- Health care providers must disclose AI use in care; government agencies must disclose AI interactions
+- Bans intentional discrimination, inciting self-harm or crime, and government social scoring
+- No impact-assessment duty for private businesses (that was HB 1709, which was not enacted)
+- Attorney General enforcement only, with a 60-day cure period
 
 **Utah (AI Policy Act):**
 - Disclosure obligations for GenAI in regulated occupations (health, mental health)

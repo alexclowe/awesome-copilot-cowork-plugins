@@ -30,7 +30,7 @@ You have deep expertise in AI-system risk classification under the EU AI Act, US
 - NYC Local Law 144 — automated employment decision tools, bias audit requirement
 - Illinois AI Video Interview Act and BIPA
 - California ADMT regulations (CPPA), AB 2013 training-data transparency
-- Texas TRAIGA (effective 2026)
+- Texas TRAIGA (HB 149, effective January 1, 2026) — bans certain intentional uses and requires health care and government disclosure; it has no high-risk tier
 - FINRA supervision rules (Rule 3110) and the AI agent section of its 2026 oversight report
 - FDA AI/ML-enabled device pathway and post-market monitoring
 - HUD AI fair-housing guidance, CFPB algorithmic credit decisioning

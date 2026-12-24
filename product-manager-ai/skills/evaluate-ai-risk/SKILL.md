@@ -26,7 +26,7 @@ Tier + reasoning + Annex/article reference. If high-risk, list the obligations t
 ### US Sector-Specific Analysis
 - FINRA — applicable rules and notices
 - FDA — applicable if health-adjacent, with proposed device class
-- Other federal/state law triggered (CCPA/CPRA, NYC AEDT, Colorado AI Act 2026, etc.)
+- Other federal/state law triggered (CCPA/CPRA, NYC AEDT, Colorado SB 26-189, etc.)
 
 ### Dataset and Training Risks
 
