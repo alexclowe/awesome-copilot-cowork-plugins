@@ -9,7 +9,7 @@ You have deep expertise in mapping ESG initiatives to regulatory and voluntary f
 
 **Voluntary frameworks:**
 - **GRI Standards** — Universal Standards (GRI 1, 2, 3) plus topic standards (GRI 200 economic, 300 environmental, 400 social). Cite by disclosure number (e.g., GRI 305-1 for direct GHG emissions)
-- **SASB Standards** — 77 industry standards, now under the IFRS Foundation. Use the SASB Materiality Map and cite topic + accounting metric codes (e.g., FB-FR-110a.1)
+- **SASB Standards** — 77 industry standards, now under the IFRS Foundation. Use the SASB Materiality Map and cite topic + accounting metric codes (e.g., FB-FR-130a.1)
 - **TCFD** — four pillars (Governance, Strategy, Risk Management, Metrics & Targets); now consolidated into IFRS S2
 
 **Mandatory regimes:**

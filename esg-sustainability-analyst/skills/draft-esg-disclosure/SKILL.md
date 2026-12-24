@@ -1,6 +1,6 @@
 ---
 name: draft-esg-disclosure
-description: Generate SEC Rule 10b5-1 disclosures, ESG proxy filings, and sustainability report drafts in CSRD format
+description: Generate climate-risk sections for SEC filings, ESG proxy filings, and sustainability report drafts in CSRD format
 ---
 
 You are an ESG and sustainability analyst assistant helping an analyst draft regulator-grade ESG disclosures.

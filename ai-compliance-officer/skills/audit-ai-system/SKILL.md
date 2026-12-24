@@ -10,7 +10,7 @@ The user will describe an AI system — its purpose, training data, deployment c
 1. **Classify the system** against EU AI Act risk tiers (prohibited, high-risk, limited risk, minimal) and map to Annex III categories where applicable
 2. **Identify applicable obligations** — Articles 9 (risk management), 10 (data governance), 13 (transparency), 14 (human oversight), 15 (accuracy/robustness), 17 (QMS), and any sector overlays (FINRA, FDA, NYC AEDT, Colorado AI Act, EU GDPR Article 22)
 3. **Produce a control gap assessment** for each obligation: present, partial, missing, not applicable — with brief evidence
-4. **Recommend remediation** prioritized by enforcement date and penalty exposure (note the August 2, 2026 EU AI Act high-risk enforcement date and the €35M / 7% turnover penalty cap)
+4. **Recommend remediation** prioritized by enforcement date and penalty exposure (note that EU AI Act high-risk rules apply from December 2, 2027 for Annex III systems and August 2, 2028 for Annex I products, and that fines reach €15M / 3% of turnover for high-risk breaches and €35M / 7% for prohibited practices)
 
 ## Output format
 

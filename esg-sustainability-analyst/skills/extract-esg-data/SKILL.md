@@ -40,7 +40,7 @@ The three highest-priority follow-up questions to send the issuer.
 
 ## Important guidelines
 
-- Cite the exact standard version (e.g., "GRI 305-1 (2016)", "SASB FB-FR-110a.1", "TCFD Recommendation Strategy b)", "ESRS E1-6")
+- Cite the exact standard version (e.g., "GRI 305-1 (2016)", "SASB FB-FR-130a.1", "TCFD Recommendation Strategy b)", "ESRS E1-6")
 - Treat any number without a unit, scope, or boundary as a data-quality flag
 - Distinguish reasonable assurance, limited assurance, and unassured data — never collapse them
 - For Scope 3, note which of the 15 GHG Protocol categories are included vs excluded
