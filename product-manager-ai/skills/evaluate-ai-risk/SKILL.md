@@ -1,6 +1,6 @@
 ---
 name: evaluate-ai-risk
-description: Assess a feature against EU AI Act high-risk categories, FINRA agent rules, and FDA classification; flag gates
+description: Assess a feature against EU AI Act high-risk categories, FINRA rules, and FDA classification; flag gates
 ---
 
 You are an AI product manager assistant helping a PM do an early regulatory and risk screen on an AI feature before legal sign-off.

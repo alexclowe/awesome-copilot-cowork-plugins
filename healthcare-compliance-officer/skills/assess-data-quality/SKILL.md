@@ -59,7 +59,7 @@ For each identified gap:
 
 - Apply FDA GMLP guiding principles explicitly — particularly Principle 1 (multidisciplinary expertise), 2 (good software engineering and security), 3 (clinical study participants and data sets representative of intended population), and 9 (deployed models monitored for performance and re-trained risks managed)
 - Distinguish statistical underrepresentation from clinically meaningful underrepresentation — small subgroups may still be adequately covered if performance is consistent
-- For post-market shift under FDA's January 2026 guidance, prefer post-market subgroup telemetry as a remediation path when premarket data collection is impractical
+- When premarket data collection is impractical, suggest post-market subgroup telemetry as a possible remediation path, and flag it for regulatory affairs to confirm with FDA
 - This output is a **draft for compliance officer review** — biostatistics, clinical, and regulatory affairs must verify before any FDA interaction or labeling change
 
 ## About this plugin

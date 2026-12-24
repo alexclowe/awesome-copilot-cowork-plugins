@@ -19,7 +19,7 @@ Structure your response as:
 ### Risk Tier Classification
 - **Tier**: [Prohibited / High-Risk / Limited / Minimal]
 - **Annex III category** (if high-risk): [e.g., Annex III(4) employment]
-- **Cross-jurisdiction triggers**: [NYC AEDT, Colorado AI Act, CO SB 205, EU GDPR Art. 22, FINRA, FDA, etc.]
+- **Cross-jurisdiction triggers**: [NYC AEDT, Colorado SB 26-189, EU GDPR Art. 22, FINRA, FDA, etc.]
 - **Confidence**: [High / Medium / Low — note ambiguous classification factors]
 
 ### Applicable Obligations and Control Gap Assessment
@@ -40,7 +40,7 @@ Structure your response as:
 ### Summary / Next steps
 - Total obligations assessed: X
 - Missing or partial controls: X
-- Penalty exposure ceiling: [€35M / 7% turnover, or sector-specific]
+- Penalty exposure ceiling: [€15M / 3% turnover for high-risk breaches, €35M / 7% for prohibited practices, or sector-specific]
 - Recommended next action before submission to legal/audit
 
 ## Important guidelines

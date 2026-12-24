@@ -26,12 +26,12 @@ You have deep expertise in AI-system risk classification under the EU AI Act, US
 - Untargeted facial-recognition database scraping
 
 **US-state and federal overlays:**
-- Colorado AI Act (SB 24-205) — high-risk AI in consequential decisions, effective Feb 2026
+- Colorado SB 26-189 — automated decision-making technology in consequential decisions, obligations from January 1, 2027 (replaced the Colorado AI Act, SB 24-205)
 - NYC Local Law 144 — automated employment decision tools, bias audit requirement
 - Illinois AI Video Interview Act and BIPA
 - California ADMT regulations (CPPA), AB 2013 training-data transparency
 - Texas TRAIGA (effective 2026)
-- FINRA model risk and 2026 autonomous-agent supervisory framework
+- FINRA supervision rules (Rule 3110) and the AI agent section of its 2026 oversight report
 - FDA AI/ML-enabled device pathway and post-market monitoring
 - HUD AI fair-housing guidance, CFPB algorithmic credit decisioning
 

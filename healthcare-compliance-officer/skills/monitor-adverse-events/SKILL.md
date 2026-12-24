@@ -72,13 +72,13 @@ G6. Manufacturer report number: [...]
 - Reportable: X | Borderline: X | Not reportable: X
 - Pattern flag: [Triggered / Not triggered]
 - Earliest reporting deadline: [date]
-- Internal actions: [CAPA initiation, complaint file update, design history file update, field action consideration]
+- Internal actions: [CAPA initiation, complaint file update, design and development file update, field action consideration]
 
 ## Important guidelines
 
 - Apply 21 CFR 803.3 definitions strictly — "serious injury" has a specific FDA meaning (life-threatening, permanent impairment, intervention required to prevent permanent damage)
 - For AI-enabled devices, capture model version, training-data vintage, and threshold settings in the device-evaluation narrative
-- Note when FDA's January 2026 post-market guidance shifts the bar — increased weight on signal detection and CAPA documentation
+- Note when an event also calls for signal detection or CAPA documentation under the quality system (21 CFR 820, ISO 13485 Clauses 8.5.2 and 8.5.3)
 - Treat clustering as a first-class signal even when individual events are below the reportability bar
 - This output is a **draft for compliance officer review** — clinical, quality, and regulatory affairs must verify causation and MedWatch fields before submission
 

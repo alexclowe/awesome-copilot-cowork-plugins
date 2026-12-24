@@ -95,7 +95,7 @@ Credentials: [RD, RDN, LD, etc.]
 ## Important guidelines
 
 - Use the Nutrition Care Process (NCP) framework: Assessment, Diagnosis, Intervention, Monitoring/Evaluation
-- Write PES (Problem-Etiology-Signs/Symptoms) statements using IDNT (International Dietetics and Nutrition Terminology)
+- Write PES (Problem-Etiology-Signs/Symptoms) statements using NCPT (Nutrition Care Process Terminology, formerly IDNT)
 - Calculate needs using evidence-based equations appropriate to the patient's condition (Mifflin-St Jeor, Penn State, condition-specific guidelines)
 - Flag critical lab values and significant weight changes
 - If the user provides incomplete information, generate with what is available and mark missing sections with [To be completed]
